@@ -1,0 +1,16 @@
+{
+  "app": "fed-reserve",
+  "v": 1,
+  "owner": "ossmaaan",
+  "repo": "fed-reserve",
+  "branch": "main",
+  "dataPath": "data.json",
+  "name": "الاحتياطي الفيدرالي",
+  "admin": {
+    "kdf": "PBKDF2-SHA256",
+    "iter": 210000,
+    "salt": "NK84Iunqt70KSYSSiTezSg==",
+    "iv": "td4ULHxm4J+adqn1",
+    "ct": "Ses3klaQx7MmuYMMaJpZ5HHIeCARCQ9XNOsf5SKgR89zPE3tb+/qq5Oyr+8Ld22i2ucDiteeYqHyu0TEv29PpIuPp97EGHeQkdB+ptaRojBHg26mjNXld5af825kf8YoK7HW/yoYpksJfpExpTwpFW6l3xpgwDM5tR9/8sKNHhDn7JSJ9cbVuzVlREcqz5M="
+  }
+}
